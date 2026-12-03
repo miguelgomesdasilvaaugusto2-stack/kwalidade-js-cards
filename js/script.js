@@ -39,8 +39,8 @@ const informacoes = [
     {
         img: './img/inserir_titulo.jpe',
         imgAlt: 'Quem que tá vendendo isso?',
-        name: 'Se perguntou o que é essa coisa, foi uma boa pergunta.',
-        text: 'Não sei para que serve, mas é legal.',
+        name: '?',
+        text: 'Se perguntou o que é essa coisa, foi uma boa pergunta.',
         price: 0.00
     },
     {
